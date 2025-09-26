@@ -1,6 +1,6 @@
 # 🌍 ZeroShot_Xfer
 
-## A Framework for Zero-Shot and Few-Shot Cross-Lingual Transfer in Low-Resource NLP**
+## A Framework for Zero-Shot and Few-Shot Cross-Lingual Transfer in Low-Resource NLP
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 
